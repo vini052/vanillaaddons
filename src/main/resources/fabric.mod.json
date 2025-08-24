@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "vanilla-addons",
+	"version": "${version}",
+	"name": "Vanilla Addons",
+	"description": "A mod that add non implemented features to vanilla Minecraft in their Mob and Biome Votes",
+	"authors": [
+		"Giobene"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/vanilla-addons/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.giobene.vanilla_addons.VanillaAddons"
+		],
+		"fabric-datagen": [
+			"com.giobene.vanilla_addons.VanillaAddonsDataGenerator"
+		],
+		"client": [
+			"com.giobene.vanilla_addons.VanillaAddonsClient"
+		]
+	},
+	"mixins": [
+		"vanilla-addons.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
